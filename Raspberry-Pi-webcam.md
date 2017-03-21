@@ -58,4 +58,5 @@ systemctl enable mjpeg-streamer.service
 
 Depending on your permissions, you might need to use `sudo` for this. If it succeeded, you will see the log confirming creating a symlink in your console.
 
-Formide can now use the webcam feed on that port in it's interface! To get webcam images in the cloud on ][Formide.com](https://formide.com), please following [this guide](https://formide.zendesk.com/hc/en-us/articles/212076949-How-do-I-access-my-webcam-from-Formide-) to setup your router with port forwarding.
+## 4. Watch your printer!
+Formide can now use the webcam feed on that port in it's interface! To get webcam images in the cloud on [Formide.com](https://formide.com), please following [this guide](https://formide.zendesk.com/hc/en-us/articles/212076949-How-do-I-access-my-webcam-from-Formide-) to setup your router with port forwarding.

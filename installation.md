@@ -25,16 +25,16 @@ export NODE_ENV=production
 formide-client
 ```
 
-Just type this into your terminal and the client will start. The first time you start it, it will create the needed folders and files to store your user data (in ~/formide). After the client is started, you can log in to the local web interface through your device's IP address, port 8080 (for example 127.0.0.1:8080).
+Just type this into your terminal and the client will start. The first time you start it, it will create the needed folders and files to store your user data (in `~/formide`). After the client is started, you can log in to the local web interface through your device's IP address, port 8080 (for example 127.0.0.1:8080).
 
-> Not sure what your device's IP address in your local network is? You can check it out by running hostname -I.
+> Not sure what your device's IP address in your local network is? You can check it out by running `hostname -I`.
 
 ## Cloud
 To connect your device to the Formide cloud platform you need to do 2 things: get your MAC address whitelisted and connect the device to your Formide account. To whitelist your device, please send an email to hello@formide.com. We typically respond the same or next working day.
 
 The second part is connecting the device to your account. To do this, go to the local web interface (running on port 8080 on the IP address of your device, for example 127.0.0.1:8080). Here you will be presented with a start page where you can choose between connecting to Formide and using the local login system. On the connect page, click on 'Connect' to be redirected to Formide.com. This redirect contains a code that Formide picks up to connect the device to your account. And that's all! You can now enjoy cloud 3D printing using Formide and your Raspberry Pi.
 
-![local-connect](https://files.readme.io/adf3462-local_connect.png)
+![Local Connect](https://files.readme.io/adf3462-local_connect.png)
 
 ## Auto boot
 Please read the [auto boot setup guide](https://github.com/PRINTR3D/formide-client-2/wiki/Raspberry-Pi-autoboot)

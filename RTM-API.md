@@ -1,0 +1,1 @@
+The Formide client houses a local version of the Formide RTM API. This allows local interfaces (like the on-board web interface or touch screens) to listen to events from the 3D printer. For more details about the Formide RTM API, including a full list off events and data, please visit [developers.formide.com](https://developers.formide.com/docs/get-started).

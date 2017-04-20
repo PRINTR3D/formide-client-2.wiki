@@ -34,8 +34,6 @@ To connect your device to the Formide cloud platform you need to do 2 things: ge
 
 The second part is connecting the device to your account. To do this, go to the local web interface (running on port 8080 on the IP address of your device, for example 127.0.0.1:8080). Here you will be presented with a start page where you can choose between connecting to Formide and using the local login system. On the connect page, click on 'Connect' to be redirected to Formide.com. This redirect contains a code that Formide picks up to connect the device to your account. And that's all! You can now enjoy cloud 3D printing using Formide and your Raspberry Pi.
 
-![Local Connect](https://files.readme.io/adf3462-local_connect.png)
-
 ## Auto boot
 Please read the [auto boot setup guide](https://github.com/PRINTR3D/formide-client-2/wiki/Raspberry-Pi-autoboot)
 

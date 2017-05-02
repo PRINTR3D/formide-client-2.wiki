@@ -21,8 +21,7 @@ curl -o- https://raw.githubusercontent.com/PRINTR3D/formide-client-2/master/scri
 Now that we have everything installed, we can run the Formide client. Since we installed the package globally (-g) in the previous step, a command becomes available to start the client:
 
 ``` bash
-export NODE_ENV=production
-formide-client
+formide-pi
 ```
 
 Just type this into your terminal and the client will start. The first time you start it, it will create the needed folders and files to store your user data (in `~/formide`). After the client is started, you can log in to the local web interface through your device's IP address, port 8080 (for example 127.0.0.1:8080).

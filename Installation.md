@@ -10,7 +10,7 @@ You also need to be able to log into a terminal as root user. If you're not sure
 Installing the client on Raspberry Pi or other compatible devices can be done by running our install script. To do this, you only need to run a single command:
 
 ``` bash
-curl -o- https://raw.githubusercontent.com/PRINTR3D/formide-client/master/scripts/install_raspberry_pi.sh | bash
+curl -o- https://raw.githubusercontent.com/PRINTR3D/formide-client-2/master/scripts/install_raspberry_pi.sh | bash
 ```
 
 > The script might prompt you to enter your sudo password to install some dependencies. Make sure you know the root password of your device!

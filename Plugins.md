@@ -9,4 +9,3 @@ This is a list of plugins for Formide client created by Printr:
 
 * [USB drive support](https://github.com/PRINTR3D/formide-client-usb-drive)
 * [Debug logs reader](https://github.com/PRINTR3D/formide-client-log-reader)
-* [GPIO control switch](https://github.com/PRINTR3D/formide-client-gpio-control-mode)

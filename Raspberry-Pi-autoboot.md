@@ -21,7 +21,7 @@ Environment=NODE_ENV=production
 WantedBy=multi-user.target
 ```
 
-This tells `systemd` to start `formide-client` using NodeJS version 4.7.0 (installed using `nvm`) on boot. It will also restart the client when it crashes (which shouldn't happen of course).
+This tells `systemd` to start `formide-client` using NodeJS version 6.11.0 (installed using `nvm`) on boot. It will also restart the client when it crashes (which shouldn't happen of course).
 
 Run the following line to enable the script:
 

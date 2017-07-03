@@ -8,7 +8,7 @@ To let Linux know we want to start a program on boot, you need to create a new s
 Description=Formide Client
 
 [Service]
-ExecStart=/home/pi/.nvm/versions/node/v4.7.0/bin/node /home/pi/.nvm/versions/node/v4.7.0/lib/node_modules/formide-client/app.js
+ExecStart=/home/pi/.nvm/versions/node/v6.11.0/bin/node /home/pi/.nvm/versions/node/v6.11.0/lib/node_modules/formide-client/app.js
 Restart=always
 StandardOutput=syslog
 StandardError=syslog
